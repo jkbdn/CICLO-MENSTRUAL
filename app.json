@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Diario Salud Ciclica",
+    "slug": "diario-salud-ciclica",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "backgroundColor": "#F6F8F7",
+      "themeColor": "#3C8D8A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Permite bloquear tus datos de salud con Face ID."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF8F4"
+      }
+    },
+    "plugins": [
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": true,
+          "faceIDPermission": "Permite bloquear tus datos de salud con Face ID."
+        }
+      ],
+      "expo-local-authentication",
+      "expo-sqlite"
+    ]
+  }
+}
